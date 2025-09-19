@@ -95,9 +95,8 @@ StyleCopReport.xml
 *.vspscc
 *.vssscc
 .builds
-*.pidb
-*.svclog
-*.scc
+//*.pidb
+
 
 # Chutzpah Test files
 _Chutzpah*
